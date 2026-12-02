@@ -457,3 +457,8 @@ footer{padding:70px 0 50px;border-top:1px solid var(--line);background:var(--bg-
 @media (prefers-reduced-motion:reduce){.rv .rainbow[data-anim] .ch{opacity:1;transform:none;animation:none}}
 .v-kids h2.rainbow .word{margin:0}
 .v-kids h2{word-spacing:.02em}
+/* mobile polish */
+@media (max-width:600px){
+  .mission .confetti,.su-card .confetti,.plan .confetti{display:none}
+  .plan .nums{font-size:clamp(40px,12.5vw,64px)}
+}
