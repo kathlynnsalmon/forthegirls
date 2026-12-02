@@ -323,7 +323,7 @@ $$("svg.lights").forEach((svg, s) => {
 
 /* ---------- reveal, parallax, floating button ---------- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
-$$(".rv").forEach(el => io.observe(el));
+$$(".rv").forEach(el => el.classList.add("in"));
 $$(".redact").forEach(red => new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { setTimeout(() => red.classList.add("open"), 350); o.disconnect(); } }), { threshold: .8 }).observe(red));
 const floatCta = $("#floatCta"), signup = $("#signup");
 function onScroll() {
